@@ -6,7 +6,12 @@ const router = createBrowserRouter([
     {
         path:'/',
         element:<Layout></Layout>,
-
+        children:[
+            {
+                path:'/',
+                element:<Home></Home>
+            }
+        ]
     }
 ])
 
