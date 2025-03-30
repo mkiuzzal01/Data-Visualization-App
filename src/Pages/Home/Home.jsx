@@ -15,6 +15,10 @@ const Home = () => {
   useEffect(() => {
     getData();
   }, []);
+
+  const endYear = initialData.filter(y=> y.end_year !== "");
+  console.log(endYear);
+  console.log(initialData);
   return <div></div>;
 };
 
