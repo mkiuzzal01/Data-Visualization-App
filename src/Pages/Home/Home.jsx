@@ -19,6 +19,9 @@ const Home = () => {
   const endYear = initialData.filter(y=> y.end_year !== "");
   console.log(endYear);
   console.log(initialData);
+  
+  if(loading) return <Loading></Loading>
+
   return <div></div>;
 };
 
