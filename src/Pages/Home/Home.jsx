@@ -22,7 +22,12 @@ const Home = () => {
   
   if(loading) return <Loading></Loading>
 
-  return <div></div>;
+  return (
+    <div>
+        <h1>This is Home Page</h1>
+        <EndYear endYear={endYear}></EndYear>
+    </div>
+  );
 };
 
 export default Home;
