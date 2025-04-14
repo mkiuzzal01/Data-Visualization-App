@@ -6,6 +6,13 @@ const EndYearChart = ({ endYear }) => {
   const svgRef = useRef();
   const tooltipRef = useRef();
 
+  useEffect(() => {
+    if (!Array.isArray(endYear)) {
+      console.error("endYear is not an array");
+      return;
+    }
+
+  }, [endYear]);
   return <div></div>;
 };
 
