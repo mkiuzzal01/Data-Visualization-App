@@ -12,6 +12,16 @@ const EndYearChart = ({ endYear }) => {
       return;
     }
 
+    const width = 1280;
+    const height = 600;
+    const marginTop = 20;
+    const marginRight = 80;
+    const marginBottom = 40;
+    const marginLeft = 80;
+
+    // Clear previous content
+    d3.select(svgRef.current).selectAll("*").remove();
+
   }, [endYear]);
   return <div></div>;
 };
