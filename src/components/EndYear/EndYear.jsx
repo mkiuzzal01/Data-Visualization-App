@@ -22,6 +22,13 @@ const EndYearChart = ({ endYear }) => {
     // Clear previous content
     d3.select(svgRef.current).selectAll("*").remove();
 
+    // Create the SVG container.
+    const svg = d3
+      .select(svgRef.current)
+      .attr("width", width)
+      .attr("height", height)
+      .attr("viewBox", [0, 0, width, height])
+
   }, [endYear]);
   return <div></div>;
 };
