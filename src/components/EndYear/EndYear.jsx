@@ -30,6 +30,8 @@ const EndYearChart = ({ endYear }) => {
       .attr("viewBox", [0, 0, width, height])
       .attr("style", "max-width: 100%; height: auto;");
 
+    const attributes = ["intensity", "likelihood", "relevance"];
+
   }, [endYear]);
   return <div></div>;
 };
