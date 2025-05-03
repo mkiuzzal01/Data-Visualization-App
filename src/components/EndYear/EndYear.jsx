@@ -31,6 +31,11 @@ const EndYearChart = ({ endYear }) => {
       .attr("style", "max-width: 100%; height: auto;");
 
     const attributes = ["intensity", "likelihood", "relevance"];
+    const color = d3.scaleOrdinal().domain(attributes).range(d3.schemeCategory10);
+
+    const x = d3.scaleBand()
+      .domain(endYear.map(d => d.end_year))
+      .range([marginLeft, width - marginRight])
 
   }, [endYear]);
   return <div></div>;
