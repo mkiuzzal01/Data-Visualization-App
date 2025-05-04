@@ -36,6 +36,11 @@ const EndYearChart = ({ endYear }) => {
     const x = d3.scaleBand()
       .domain(endYear.map(d => d.end_year))
       .range([marginLeft, width - marginRight])
+      .padding(0.1);
+
+    const y = d3.scaleLinear()
+      .domain([0, d3.max(endYear, d => Math.max(d.intensity, d.likelihood, d.relevance, d.topic))])
+      .nice()
 
   }, [endYear]);
   return <div></div>;
