@@ -41,6 +41,14 @@ const EndYearChart = ({ endYear }) => {
     const y = d3.scaleLinear()
       .domain([0, d3.max(endYear, d => Math.max(d.intensity, d.likelihood, d.relevance, d.topic))])
       .nice()
+      .range([height - marginBottom, marginTop]);
+
+    // Append the bars for each attribute.
+    svg.append("g")
+      .selectAll("g")
+      .data(endYear)
+      .join("g")
+      .attr("transform", d => `translate(${x(d.end_year)},0)`)
 
   }, [endYear]);
   return <div></div>;
