@@ -49,7 +49,14 @@ const EndYearChart = ({ endYear }) => {
       .data(endYear)
       .join("g")
       .attr("transform", d => `translate(${x(d.end_year)},0)`)
-
+      .selectAll("rect")
+      .data(d => attributes.map(attr => ({ key: attr, value: d[attr], data: d })))
+      .join("rect")
+      .attr("x", (d, i) => x.bandwidth() / attributes.length * i)
+      .attr("y", d => y(d.value))
+      .attr("width", x.bandwidth() / attributes.length)
+      .attr("height", d => y(0) - y(d.value))
+;
   }, [endYear]);
   return <div></div>;
 };
