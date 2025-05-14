@@ -56,7 +56,13 @@ const EndYearChart = ({ endYear }) => {
       .attr("y", d => y(d.value))
       .attr("width", x.bandwidth() / attributes.length)
       .attr("height", d => y(0) - y(d.value))
-;
+      .attr("fill", d => color(d.key))
+      .on("mouseover", function(event, d) {
+        d3.select(this).attr("fill", "orange");
+        d3.select(tooltipRef.current)
+          .style("display", "block")
+
+      });
   }, [endYear]);
   return <div></div>;
 };
