@@ -61,7 +61,16 @@ const EndYearChart = ({ endYear }) => {
         d3.select(this).attr("fill", "orange");
         d3.select(tooltipRef.current)
           .style("display", "block")
-
+          .html(`
+            <strong>${d.key.toUpperCase()}</strong><br>
+            Value: ${d.value}<br>
+            Year: ${d.data?.end_year}<br>
+            Country: ${d.data?.country}<br>
+            Topics: ${d.data?.topic}<br>
+            Region: ${d.data?.region}<br>
+            City: ${d.data?.city}
+          `)
+`)
       });
   }, [endYear]);
   return <div></div>;
