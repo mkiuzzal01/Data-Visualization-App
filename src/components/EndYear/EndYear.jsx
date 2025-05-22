@@ -70,7 +70,10 @@ const EndYearChart = ({ endYear }) => {
             Region: ${d.data?.region}<br>
             City: ${d.data?.city}
           `)
-`)
+          .style("left", (event.pageX + 15) + "px")
+          .style("top", (event.pageY - 28) + "px");
+      })
+
       });
   }, [endYear]);
   return <div></div>;
