@@ -73,8 +73,11 @@ const EndYearChart = ({ endYear }) => {
           .style("left", (event.pageX + 15) + "px")
           .style("top", (event.pageY - 28) + "px");
       })
-
+      .on("mouseout", function(event, d) {
+        d3.select(this).attr("fill", color(d.key));
+        d3.select(tooltipRef.current).style("display", "none");
       });
+
   }, [endYear]);
   return <div></div>;
 };
