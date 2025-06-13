@@ -78,6 +78,12 @@ const EndYearChart = ({ endYear }) => {
         d3.select(tooltipRef.current).style("display", "none");
       });
 
+    // Append the horizontal axis.
+    svg.append("g")
+      .attr("transform", `translate(0,${height - marginBottom})`)
+      .call(d3.axisBottom(x).tickSizeOuter(0))
+      .call(g => g.selectAll(".domain").remove());
+
   }, [endYear]);
   return <div></div>;
 };
