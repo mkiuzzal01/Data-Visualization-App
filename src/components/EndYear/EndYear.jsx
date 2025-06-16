@@ -84,6 +84,12 @@ const EndYearChart = ({ endYear }) => {
       .call(d3.axisBottom(x).tickSizeOuter(0))
       .call(g => g.selectAll(".domain").remove());
 
+    // Append the vertical axis.
+    svg.append("g")
+      .attr("transform", `translate(${marginLeft},0)`)
+      .call(d3.axisLeft(y).ticks(null, "s"))
+      .call(g => g.selectAll(".domain").remove());
+
   }, [endYear]);
   return <div></div>;
 };
