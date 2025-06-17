@@ -90,6 +90,14 @@ const EndYearChart = ({ endYear }) => {
       .call(d3.axisLeft(y).ticks(null, "s"))
       .call(g => g.selectAll(".domain").remove());
 
+    // Add legend
+    const legend = svg.append("g")
+      .attr("transform", `translate(${width - marginRight - 10}, ${marginTop})`)
+      .selectAll("g")
+      .data(attributes)
+      .join("g")
+      .attr("transform", (d, i) => `translate(0, ${i * 20})`);
+
   }, [endYear]);
   return <div></div>;
 };
