@@ -98,6 +98,11 @@ const EndYearChart = ({ endYear }) => {
       .join("g")
       .attr("transform", (d, i) => `translate(0, ${i * 20})`);
 
+    legend.append("rect")
+      .attr("width", 15)
+      .attr("height", 15)
+      .attr("fill", color);
+
   }, [endYear]);
   return <div></div>;
 };
