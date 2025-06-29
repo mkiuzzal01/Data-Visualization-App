@@ -108,8 +108,9 @@ const EndYearChart = ({ endYear }) => {
       .attr("y", 9.5)
       .attr("dy", "0.32em")
       .text(d => d);
-
+      
   }, [endYear]);
+
   return <div></div>;
 };
 
