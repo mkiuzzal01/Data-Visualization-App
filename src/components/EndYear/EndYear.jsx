@@ -111,7 +111,12 @@ const EndYearChart = ({ endYear }) => {
       
   }, [endYear]);
 
-  return <div></div>;
+  return (
+    <div style={{ position: "relative" }}>
+      <svg ref={svgRef}></svg>
+      <div
+    </div>
+  );
 };
 
 export default EndYearChart;
