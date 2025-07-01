@@ -115,7 +115,19 @@ const EndYearChart = ({ endYear }) => {
     <div style={{ position: "relative" }}>
       <svg ref={svgRef}></svg>
       <div
+        ref={tooltipRef}
+        style={{
+          position: "absolute",
+          backgroundColor: "white",
+          padding: "5px",
+          border: "1px solid #ccc",
+          borderRadius: "5px",
+          display: "none",
+          pointerEvents: "none",
+        }}
+      ></div>
     </div>
+  );
   );
 };
 
