@@ -128,7 +128,17 @@ const EndYearChart = ({ endYear }) => {
       ></div>
     </div>
   );
-  );
+};
+
+EndYearChart.propTypes = {
+  endYear: PropTypes.arrayOf(
+    PropTypes.shape({
+      end_year: PropTypes.number.isRequired,
+      intensity: PropTypes.number.isRequired,
+      likelihood: PropTypes.number.isRequired,
+      relevance: PropTypes.number.isRequired,
+    })
+  ).isRequired,
 };
 
 export default EndYearChart;
