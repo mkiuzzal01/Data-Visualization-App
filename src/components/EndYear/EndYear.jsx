@@ -137,6 +137,11 @@ EndYearChart.propTypes = {
       intensity: PropTypes.number.isRequired,
       likelihood: PropTypes.number.isRequired,
       relevance: PropTypes.number.isRequired,
+      year: PropTypes.number.isRequired,
+      country: PropTypes.string.isRequired,
+      topics: PropTypes.string.isRequired,
+      region: PropTypes.string.isRequired,
+      city: PropTypes.string.isRequired
     })
   ).isRequired,
 };
