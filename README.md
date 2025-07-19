@@ -1,3 +1,8 @@
 # Data Visualization App
 
 A React, Vite, and D3.js analytics application visualizing end-year intensity, likelihood, and relevance metrics with interactive hover tooltips.
+
+## Features
+- Fetches visualization data from `http://localhost:5000/all-data` via Axios
+- Grouped multi-metric D3.js bar chart with ordinal color scale and legend
+- Interactive hover tooltip showing country, topic, region, and year
