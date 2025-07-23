@@ -6,3 +6,7 @@ A React, Vite, and D3.js analytics application visualizing end-year intensity, l
 - Fetches visualization data from `http://localhost:5000/all-data` via Axios
 - Grouped multi-metric D3.js bar chart with ordinal color scale and legend
 - Interactive hover tooltip showing country, topic, region, and year
+
+## Tech Stack
+- React 18, Vite, React Router v6
+- D3.js v7, Axios, Tailwind CSS, DaisyUI
