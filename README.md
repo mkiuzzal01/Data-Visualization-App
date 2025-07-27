@@ -10,3 +10,8 @@ A React, Vite, and D3.js analytics application visualizing end-year intensity, l
 ## Tech Stack
 - React 18, Vite, React Router v6
 - D3.js v7, Axios, Tailwind CSS, DaisyUI
+
+## Components
+- `Home` — Fetches and filters valid `end_year` dataset records
+- `EndYearChart` — D3 SVG chart, axes, legend, and tooltip overlay
+- `Loading` / `SideBar` / `Layout` — Shared layout and loading state
