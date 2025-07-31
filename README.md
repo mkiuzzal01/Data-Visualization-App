@@ -15,3 +15,9 @@ A React, Vite, and D3.js analytics application visualizing end-year intensity, l
 - `Home` — Fetches and filters valid `end_year` dataset records
 - `EndYearChart` — D3 SVG chart, axes, legend, and tooltip overlay
 - `Loading` / `SideBar` / `Layout` — Shared layout and loading state
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
